@@ -104,7 +104,7 @@ portfolio-web/
 
 ## Intellectual Property & License
 
-**Copyright © 2025 – 2026 Ade Ramadhani Putra (Rama-X2). Hak cipta dilindungi undang-undang. / All rights reserved.**
+**Copyright © 2025 - 2026 Ade Ramadhani Putra (Rama-X2). Hak cipta dilindungi undang-undang. / All rights reserved.**
 
 The source code, custom design, visual assets, branding, and written content contained within this repository are proprietary. This repository is made publicly visible for portfolio presentation and code review purposes only.
 
